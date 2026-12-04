@@ -1,0 +1,48 @@
+baseURL = "https://lorerocchi.github.io/"
+languageCode = "en"
+title = "Lorenzo Rocchi | Particle Physics"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+[pagination]
+  pagerSize = 10
+
+[params]
+  name = "Your Name"
+  role = "PhD Researcher in Particle Physics"
+  institution = "Your Institution"
+  location = "Geneva, Switzerland"
+  description = "Personal website of a researcher in experimental particle physics."
+  email = "your.email@example.com"
+  github = "https://github.com/YOUR-GITHUB-USERNAME"
+  orcid = ""
+  linkedin = ""
+  googleScholar = ""
+  cvFile = "/files/CV.pdf"
+  showResearchTags = true
+
+[menu]
+  [[menu.main]]
+    name = "About"
+    pageRef = "about"
+    weight = 1
+  [[menu.main]]
+    name = "Research"
+    pageRef = "research"
+    weight = 2
+  [[menu.main]]
+    name = "Publications"
+    pageRef = "publications"
+    weight = 3
+  [[menu.main]]
+    name = "CV"
+    pageRef = "cv"
+    weight = 4
+  [[menu.main]]
+    name = "Contacts"
+    pageRef = "contacts"
+    weight = 5
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false

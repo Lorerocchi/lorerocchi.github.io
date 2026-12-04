@@ -1,0 +1,2 @@
+Copy your actual CV PDF into this folder and name it CV.pdf.
+The public CV page links to /files/CV.pdf.
