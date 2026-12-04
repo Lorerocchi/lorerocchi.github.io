@@ -1,22 +1,11 @@
 ---
-title: "Publications"
-description: "Selected papers, preprints and conference contributions."
+title: "Publications and conference contributions"
+description: "Conference presentations and scientific contributions."
 ---
 
-Add your publications below. Replace the examples with real bibliographic records and verified links.
+The conference contributions below are taken from my CV. Journal articles and preprints can be added here as they are published.
 
-## Journal articles and preprints
+## Conference presentations
 
-- **Author(s), “Title of the paper,”** *Journal* **volume**, page (year). [DOI](https://doi.org/) · [arXiv](https://arxiv.org/)
-
-## Conference contributions
-
-- **Your Name**, “Talk or poster title,” Conference, location, year. [Slides](#)
-
-## Profiles
-
-- [Google Scholar](https://scholar.google.com/) — add your profile URL in `hugo.toml`.
-- [ORCID](https://orcid.org/) — add your ORCID URL in `hugo.toml`.
-- [INSPIRE-HEP](https://inspirehep.net/) — add your author profile if applicable.
-
-*Do not leave placeholder citations online; replace or remove them before launch.*
+- **“Characterization and comparison of different MPGDs”** — S.I.F. National Congress, Florence, September 2026. Comparative study of Micromegas, GEM and μ-RWELL detectors.
+- **“Automated and user-friendly Connectivity Test”** — 117th LHCb Week Conference, Beijing, September 2025. Presented automated tools for LHCb Muon System connectivity tests.

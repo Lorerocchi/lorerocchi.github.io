@@ -1,21 +1,18 @@
 ---
 title: "About me"
-description: "Background and current research activity."
+description: "Particle physics, detector research and science outreach."
 ---
 
-## Hello
+## Research profile
 
-I am **Your Name**, a PhD researcher in experimental particle physics at **Your Institution**.
+I am a PhD student in particle physics at Sapienza University of Rome. My research combines calorimeter R&D for particle-physics experiments with the development and characterization of detector technologies.
 
-My work focuses on experimental searches for physics beyond the Standard Model, detector instrumentation and the development and characterization of particle-detector systems.
+My doctoral work focuses on calorimetry for upgrades to existing experiments, with a focus on PADME. It builds on my earlier work with Micromegas detectors and includes simulation studies of possible calorimetric techniques for medical physics. I am also interested in detector technologies for future facilities such as the Future Circular Collider (FCC) and the Physics Beyond Colliders programme.
 
-This page is a concise overview of my research, publications and academic activities. Replace this introductory text with a short biography covering your education, current position and scientific interests.
+## Academic background
 
-## At a glance
+I completed my master's degree in physics at Sapienza, graduating with 110/110 cum laude. My thesis, *Characterization and comparison of different Micro Pattern Gaseous Detectors*, compared detector technologies used in experimental particle physics. I previously earned my bachelor's degree in physics at Sapienza, also with 110/110 cum laude, with a thesis on invisible particles.
 
-- **Position:** PhD researcher
-- **Field:** Experimental particle physics
-- **Institution:** Your Institution
-- **Location:** Geneva, Switzerland
+## Community and teaching
 
-> Replace all example details with verified information before publishing.
+Alongside research, I have contributed to student-led physics outreach and academic community-building. I served as President of the Sapienza section of the Italian Association of Physics Students and later as its National Secretary. I have also tutored first-year mechanics and taken part in public science communication.

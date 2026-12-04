@@ -1,28 +1,18 @@
 ---
 title: "Research"
-description: "Research interests and experimental activities."
+description: "Calorimetry, gaseous detectors and simulation for particle physics."
 ---
 
-My research interests lie in experimental particle physics, with an emphasis on precision detector instrumentation and searches for physics beyond the Standard Model.
+My research is experimental, with a focus on detector development and instrumentation. The work spans upgrades to current experiments, detector characterization and studies relevant to future facilities.
 
-## Research topics
+## PADME and calorimetry
 
-### Dark-sector searches
+Research and development in calorimetry for upgrades to existing particle-physics experiments, with a focus on PADME. My doctoral work also includes simulation studies exploring potential applications of calorimetric techniques in medical physics.
 
-Experimental searches for weakly coupled particles and hidden-sector phenomena, including strategies to probe physics beyond the Standard Model.
+## Micromegas and gaseous detectors
 
-### PADME
+My master's thesis, *Characterization and comparison of different Micro Pattern Gaseous Detectors*, studied the development and performance characterization of Micromegas and other MPGDs. This work connects to detector R&D for current and future experiments.
 
-Work related to the PADME experiment and its detector systems. Add a short description of your specific responsibilities, analysis contributions or hardware activities.
+## Future experiments
 
-### Detector R&D and instrumentation
-
-Development, characterization and operation of particle-detector hardware, including detector response, calibration, monitoring and radiation effects.
-
-### X17 and light new-physics searches
-
-Interest in experimental signatures and detector requirements relevant to searches for light, weakly coupled states. Specify your actual involvement and the relevant analyses or R&D.
-
----
-
-*This section is a starting point. Keep only topics that accurately represent your research and describe your personal contribution precisely.*
+I am interested in detector technologies for future particle-physics facilities, including the Future Circular Collider (FCC) and the Physics Beyond Colliders programme.

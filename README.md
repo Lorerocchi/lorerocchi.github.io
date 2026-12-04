@@ -17,14 +17,15 @@ Edit these files first:
 1. `hugo.toml`
    - Replace `YOUR-GITHUB-USERNAME` in `baseURL`.
    - Set your name, role, institution, location and social links under `[params]`.
+   - To use a real portrait, add it under `static/images/` and set `profileImage` to its URL.
 2. `content/about.md`
-   - Replace the example biography.
+   - Review and update the biography as your role and research evolve.
 3. `content/research/_index.md`
    - Adapt the research description and topics to your actual work.
 4. `content/publications/_index.md`
    - Add your papers and links.
 5. `content/cv/_index.md`
-   - Add your CV PDF as `static/files/CV.pdf`.
+   - Update the CV details and PDF link when replacing the supplied CV.
 6. `content/contacts/_index.md`
    - Add your public contact details.
 
@@ -92,13 +93,13 @@ Then on GitHub:
 
 Subsequent commits pushed to `main` will deploy automatically.
 
-## 6. Add your CV
+## 6. Update your portrait and CV
 
-Copy your PDF to:
+The homepage currently uses a portrait placeholder at `static/images/profile-placeholder.svg`.
+Add your photo under `static/images/`, update `profileImage` in `hugo.toml`, and change the image alt text in `layouts/index.html`.
 
-`static/files/CV.pdf`
-
-The CV page links to `/files/CV.pdf`. The PDF itself is not included in this starter because you have not supplied one.
+The supplied CV is `static/files/Lorenzo Rocchi CV-2.pdf`, linked from the CV page.
+If you replace it, update the PDF URL in `content/cv/_index.md`.
 
 ## 7. Update the site
 
